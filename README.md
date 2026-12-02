@@ -7,4 +7,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0092-reverse-linked-list-ii) |
+## Array
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
