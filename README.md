@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
 ## Stack
 |  |
@@ -24,4 +25,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
