@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0283-move-zeroes) |
+| [0496-next-greater-element-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
@@ -30,10 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
@@ -44,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0242-valid-anagram) |
+| [0496-next-greater-element-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 ## Sorting
 |  |
 | ------- |
