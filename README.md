@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [0739-daily-temperatures](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0739-daily-temperatures) |
+| [1480-running-sum-of-1d-array](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1920-build-array-from-permutation) |
 ## Stack
 |  |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1920-build-array-from-permutation) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
