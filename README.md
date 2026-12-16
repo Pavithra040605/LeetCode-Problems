@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0203-remove-linked-list-elements) |
+| [0326-power-of-three](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Floyd's Cycle Finding Algorithm
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0070-climbing-stairs) |
+| [0326-power-of-three](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Dynamic Programming
