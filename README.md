@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0035-search-insert-position) |
+| [0118-pascals-triangle](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0283-move-zeroes) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
