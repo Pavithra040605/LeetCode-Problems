@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Floyd's Cycle Finding Algorithm
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Dynamic Programming
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0342-power-of-four) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Divide and Conquer
 |  |
