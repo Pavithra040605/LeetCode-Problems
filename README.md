@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -52,12 +53,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0242-valid-anagram) |
+| [3842-toggle-light-bulbs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
