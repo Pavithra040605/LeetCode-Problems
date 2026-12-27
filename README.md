@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/1920-build-array-from-permutation) |
+| [3894-traffic-signal-color](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
+| [3894-traffic-signal-color](https://github.com/Pavithra040605/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
